@@ -1,4 +1,4 @@
-# AI Doorways: Using GitHub Copilot to Build an Interactive Shiny App
+# Use GitHub Copilot to Build an Interactive Shiny App
 
 In this exercise, you will use [GitHub Copilot](https://docs.github.com/en/copilot/using-github-copilot/using-github-copilot-in-the-command-line) as a programming tool to go from a raw dataset to a working interactive [Shiny](https://shiny.posit.co/) app. You will pick a dataset that interests you from the Urban Data Catalogue, write a script to download and clean it, and build an app that lets a user explore it visually.
 
@@ -45,6 +45,8 @@ Browse the [Urban Data Catalogue](https://datacatalog.urban.org/search/type/data
 ## Step 3: Direct Copilot to Write a Data Download and Cleaning Script
 
 Direct Github Copilot to create an R script that downloads or reads in your dataset and prepares it for use in the app. 
+
+**To use Copilot**: at the command line, type `copilot`, then prompt via open-ended text. It can be helpful to ask Copilot to review the repo (in this case, the README) and summarize its understanding of the project before asking it to develop any code.
 
  - Give Copilot specific instructions and check its output carefully before running. 
  - It's likely that you will want to/should provide multiple corrective prompts to address issues that arise in the first pass. 
